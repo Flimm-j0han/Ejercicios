@@ -5,7 +5,7 @@ public abstract class Vehiculo {
     private String modelo;
     private int anio;
 
-    private Propietario duenio; //Creacion de objeto de la clase (tipo de dato) Propietario
+    private Propietario duenio;
 
     public Vehiculo(String marca, String modelo, int anio, Propietario duenio) {
         this.marca = marca;
@@ -39,12 +39,11 @@ public abstract class Vehiculo {
     }
 
     public Propietario getDuenio() {
-        //Retorna un objeto de la clase propietario
         return duenio;
     }
 
     public void setDuenio(Propietario duenio) {
-        //Recibe parametro de la clase propietario
+
         this.duenio = duenio;
     }
 

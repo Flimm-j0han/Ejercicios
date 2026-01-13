@@ -12,7 +12,7 @@ public class Propietario {
     }
 
     public String getCedula() {
-        return cedula; //Set no, la cedula no cambia
+        return cedula;
     }
 
     public String getNombre() {

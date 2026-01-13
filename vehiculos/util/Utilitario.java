@@ -13,13 +13,12 @@ public class Utilitario {
     private List<Propietario> propietarios;
     private List<Vehiculo> vehiculos;
 
-    //NO tiene constructor por parametros, es por defecto (inicializa las listas
+
     public Utilitario() {
         propietarios = new ArrayList<>();
         vehiculos = new ArrayList<>();
     }
 
-    //Requerimientos aca - Metodos para guardar datos
     public void agregarPropietario(String cedula, String nombre, String telefono) {
         Propietario pr = buscarPropietario(cedula);
         if (pr == null) {
@@ -27,7 +26,7 @@ public class Utilitario {
         } else {
             System.out.println("Propietario ya existe");
         }
-        // Quitada la línea duplicada: propietarios.add(...) fuera del if
+
     }
 
 

@@ -9,7 +9,6 @@ public class Utilitario {
     public Utilitario() {listaClientesEmpresas=new ArrayList<>();}
     //Get lista
     public List<ClienteEmpresa> getListaClientesEmpresas() {return listaClientesEmpresas;}
-    /////////////////////////////////
 
     public void crearCliente(String nombre){
         ClienteEmpresa nuevoCliente= buscarCliente(nombre);
@@ -63,7 +62,7 @@ public class Utilitario {
         }
     }
 
-    //Metodo para crear contratos solo a Clientes que tengan asociado un proveedor
+
     public void crearContratosProveedorCliente(String nombreCliente, String nombreProveedor, double precio, int duracioMeses){
         ClienteEmpresa ce= buscarCliente(nombreCliente);
         if (ce!=null){
@@ -81,7 +80,7 @@ public class Utilitario {
         }
     }
 
-    //Metodo auxiliar para encontrar el proveedor asociado con el cliente y agregarle un contrato posteriormente
+
     public Proveedor recorrerProveedores(ClienteEmpresa ce, String nombreP){
         for(Proveedor p:ce.getListaProveedores()){
             if (p.getNombre().equalsIgnoreCase(nombreP)){
