@@ -1,5 +1,4 @@
-package negocio;
-
+package vehiculos.util.negocio;
 
 public class Propietario {
     private String cedula;

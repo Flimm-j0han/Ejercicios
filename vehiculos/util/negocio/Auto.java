@@ -1,8 +1,8 @@
-package negocio;
+package vehiculos.util.negocio;
 
 import java.util.GregorianCalendar;
 
-public class Auto extends Vehiculo{
+public class Auto extends Vehiculo {
     private String traccion;
     private String tipo;
 
@@ -31,16 +31,17 @@ public class Auto extends Vehiculo{
     @Override
     public String toString() {
         return super.toString() + "\nTraccion: " + traccion +
-                                    "\nTipo: " + tipo;
+                "\nTipo: " + tipo;
     }
+
     @Override
-    public int matricula(){
-        GregorianCalendar gc= new GregorianCalendar();
+    public int matricula() {
+        GregorianCalendar gc = new GregorianCalendar();
         int anio = gc.get(GregorianCalendar.YEAR);
-        int calculo= 300-((anio-getAnio())*10);
-        if (calculo>0){
+        int calculo = 300 - ((anio - getAnio()) * 10);
+        if (calculo > 0) {
             return calculo;
-        }else{
+        } else {
             return 10;
         }
     }

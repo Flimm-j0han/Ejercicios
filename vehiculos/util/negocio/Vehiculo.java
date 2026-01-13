@@ -1,6 +1,6 @@
-package negocio;
+package vehiculos.util.negocio;
 
-public abstract class Vehiculo{
+public abstract class Vehiculo {
     private String marca;
     private String modelo;
     private int anio;
@@ -49,7 +49,7 @@ public abstract class Vehiculo{
     }
 
     @Override
-    public String toString (){
+    public String toString() {
         return "Marca: " + marca +
                 "\nModelo: " + modelo +
                 "\nAnio: " + anio +
@@ -57,8 +57,4 @@ public abstract class Vehiculo{
     }
 
     public abstract int matricula();
-
-
-
-
 }

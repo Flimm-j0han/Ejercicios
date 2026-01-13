@@ -1,4 +1,4 @@
-package negocio;
+package vehiculos.util.negocio;
 
 import java.util.GregorianCalendar;
 
@@ -29,19 +29,19 @@ public class Moto extends Vehiculo {
     }
 
     @Override
-    public String toString(){
+    public String toString() {
         return super.toString() + "\nAltura: " + altura +
-                                    "\nArranque: " + arranque;
+                "\nArranque: " + arranque;
     }
 
     @Override
-    public int matricula(){
-        GregorianCalendar gc= new GregorianCalendar();
+    public int matricula() {
+        GregorianCalendar gc = new GregorianCalendar();
         int anio = gc.get(GregorianCalendar.YEAR);
-        int calculo= 200-((anio-getAnio())*10);
-        if (calculo>0){
+        int calculo = 200 - ((anio - getAnio()) * 10);
+        if (calculo > 0) {
             return calculo;
-        }else{
+        } else {
             return 10;
         }
     }
